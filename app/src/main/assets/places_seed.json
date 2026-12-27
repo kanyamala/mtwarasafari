@@ -1,0 +1,157 @@
+[
+  {
+    "id": "mikindani-old-town",
+    "name": "Mikindani Old Town",
+    "type": "HISTORICAL",
+    "lat": -10.2817,
+    "lng": 40.1178,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Street_scene,_Magengeni_Mikindani.jpg?width=1024",
+    "keywords": [
+      "mikindani",
+      "mikindani town"
+    ],
+    "description": "A small Swahili trading town on Mikindani Bay, once an Arab and German colonial port. Wander narrow streets of coral-stone houses with carved wooden doors, the old slave market and the waterfront."
+  },
+  {
+    "id": "livingstone-house",
+    "name": "Livingstone House",
+    "type": "HISTORICAL",
+    "lat": -10.2808,
+    "lng": 40.117,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Livingstone_House,_Mikindani,_Tanzania.JPG?width=1024",
+    "keywords": [
+      "livingstone"
+    ],
+    "description": "The house where the explorer David Livingstone is said to have stayed in 1866 before setting off on his last journey into the interior of Africa."
+  },
+  {
+    "id": "old-boma",
+    "name": "Old Boma, Mikindani",
+    "type": "HISTORICAL",
+    "lat": -10.2797,
+    "lng": 40.1158,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Boma_Hotel,_Mikindani,_Tanzania.JPG?width=1024",
+    "keywords": [
+      "old boma",
+      "boma"
+    ],
+    "description": "A whitewashed German fort built in 1895 on the hill above Mikindani, restored as a hotel. Great views over the bay at sunset."
+  },
+  {
+    "id": "mikindani-bay",
+    "name": "Mikindani Bay",
+    "type": "NATURE",
+    "lat": -10.2745,
+    "lng": 40.1105,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikindani_Bay_from_Old_Boma_Hotel,_Tanzania.JPG?width=1024",
+    "keywords": [
+      "mikindani bay",
+      "dhow"
+    ],
+    "description": "A sheltered bay lined with mangroves and coconut palms where local dhows anchor. Calm water for kayaking and bird watching."
+  },
+  {
+    "id": "msimbati-beach",
+    "name": "Msimbati Beach",
+    "type": "BEACH",
+    "lat": -10.308,
+    "lng": 40.433,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View_across_Mnazi_Bay_small.jpg?width=1024",
+    "keywords": [
+      "msimbati"
+    ],
+    "description": "A long white-sand beach on the Msimbati peninsula with turquoise water, coral reefs and fishing villages. The gateway to the marine park."
+  },
+  {
+    "id": "mnazi-bay",
+    "name": "Mnazi Bay–Ruvuma Estuary Marine Park",
+    "type": "NATURE",
+    "lat": -10.33,
+    "lng": 40.38,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View_across_Mnazi_Bay_small.jpg?width=1024",
+    "keywords": [
+      "mnazi bay",
+      "mnazi",
+      "marine park"
+    ],
+    "description": "Protected coastline with coral reefs, mangroves, sea turtles and dolphins. Snorkelling, diving and boat trips from Msimbati."
+  },
+  {
+    "id": "ruvuma-estuary",
+    "name": "Ruvuma River Estuary",
+    "type": "NATURE",
+    "lat": -10.4744,
+    "lng": 40.4369,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Near_the_Cataracts_of_the_Rovuma.jpg?width=1024",
+    "keywords": [
+      "ruvuma",
+      "rovuma"
+    ],
+    "description": "Where the Ruvuma River, the border with Mozambique, meets the Indian Ocean. Wild mangrove channels rich in birdlife."
+  },
+  {
+    "id": "mtwara-port",
+    "name": "Mtwara Port",
+    "type": "CITY",
+    "lat": -10.2625,
+    "lng": 40.1865,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mtwara_town_new_road_to_the_port.JPG?width=1024",
+    "keywords": [
+      "mtwara port",
+      "port",
+      "bandari"
+    ],
+    "description": "The deep-water port of southern Tanzania, busy with cashew exports and cargo ships. A common meeting point for trips along the coast."
+  },
+  {
+    "id": "mtwara-town",
+    "name": "Mtwara Town Centre",
+    "type": "CITY",
+    "lat": -10.2736,
+    "lng": 40.1828,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mtwara-jour.JPG?width=1024",
+    "keywords": [
+      "mtwara town",
+      "town centre",
+      "mjini"
+    ],
+    "description": "The regional capital, with markets, restaurants, banks and the bus stand. Good place to stock up before excursions."
+  },
+  {
+    "id": "shangani-beach",
+    "name": "Shangani Beach",
+    "type": "BEACH",
+    "lat": -10.2555,
+    "lng": 40.2045,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mtwara-2.jpg?width=1024",
+    "keywords": [
+      "shangani"
+    ],
+    "description": "Mtwara's town beach: a palm-lined shore with fresh seafood stalls, swimming at high tide and relaxed evenings."
+  },
+  {
+    "id": "msangamkuu-beach",
+    "name": "Msangamkuu Beach",
+    "type": "BEACH",
+    "lat": -10.229,
+    "lng": 40.2105,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mtwara-3.jpg?width=1024",
+    "keywords": [
+      "msangamkuu"
+    ],
+    "description": "A quiet peninsula beach across Mtwara Bay, reached by a short ferry ride. Clean sand and shallow water."
+  },
+  {
+    "id": "makonde-plateau",
+    "name": "Makonde Plateau (Newala)",
+    "type": "NATURE",
+    "lat": -10.896,
+    "lng": 39.245,
+    "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Makonde_Plateau_escarpment.JPG?width=1024",
+    "keywords": [
+      "makonde",
+      "newala"
+    ],
+    "description": "A cool highland escarpment with sweeping views over the Ruvuma valley, home of the famous Makonde wood carvers."
+  }
+]
